@@ -4,4 +4,4 @@ Reproducible experiments in recursive intelligence and evaluation. First experim
 
 Run `python3 -m unittest discover -s tests`.
 
-Outputs are experimental evidence, not claims of autonomous intelligence. Private preparation; licensing pending.
+Outputs are experimental evidence, not claims of autonomous intelligence. Licensed under [Apache 2.0](LICENSE).
