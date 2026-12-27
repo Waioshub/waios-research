@@ -1,0 +1,20 @@
+[
+  {"case": "signed negative answer", "text": "-21", "expected": -21, "status": "PASS"},
+  {"case": "explicit positive sign", "text": "+21", "expected": 21, "status": "PASS"},
+  {"case": "surrounding whitespace", "text": "  -21\n", "expected": -21, "status": "PASS"},
+  {"case": "wrong sign", "text": "21", "expected": -21, "status": "WRONG_VALUE"},
+  {"case": "negative left operand", "text": "-3 * 7 = -21", "expected": -21, "status": "FORMAT_ONLY"},
+  {"case": "negative right operand", "text": "3 * -7 = -21", "expected": -21, "status": "FORMAT_ONLY"},
+  {"case": "two negative operands", "text": "-3 * -7 = +21", "expected": 21, "status": "FORMAT_ONLY"},
+  {"case": "signed positive operand and matching final", "text": "+3 * -7 = -21\nResultado: -21", "expected": -21, "status": "FORMAT_ONLY"},
+  {"case": "zero product", "text": "-3 * 0 = 0", "expected": 0, "status": "FORMAT_ONLY"},
+  {"case": "incorrect multiplication despite expected result", "text": "3 * 7 = -21", "expected": -21, "status": "WRONG_VALUE"},
+  {"case": "incorrect multiplication despite matching final result", "text": "-3 * -7 = -21\nResultado: -21", "expected": -21, "status": "WRONG_VALUE"},
+  {"case": "consistent multiplication with wrong expected result", "text": "3 * 7 = 21", "expected": -21, "status": "WRONG_VALUE"},
+  {"case": "final result contradicts equation", "text": "-3 * 7 = -21\nResultado: 21", "expected": -21, "status": "WRONG_VALUE"},
+  {"case": "empty output", "text": "", "expected": -21, "status": "UNPARSED"},
+  {"case": "missing equals", "text": "-3 * 7 -21", "expected": -21, "status": "UNPARSED"},
+  {"case": "missing final result", "text": "-3 * 7 = -21\nResultado:", "expected": -21, "status": "UNPARSED"},
+  {"case": "trailing prose", "text": "-21 is the answer", "expected": -21, "status": "UNPARSED"},
+  {"case": "unsupported operator", "text": "-14 - 7 = -21", "expected": -21, "status": "UNPARSED"}
+]
